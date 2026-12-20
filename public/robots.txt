@@ -1,3 +1,15 @@
-# https://www.robotstxt.org/robotstxt.html
 User-agent: *
-Disallow:
+Allow: /
+Disallow: /dashboard-vet
+Disallow: /dashboard-cliente
+Disallow: /vet/
+Disallow: /videollamada/
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password/
+Disallow: /compra-exitosa
+Disallow: /compra-fallida
+Disallow: /compra-pendiente
+
+Sitemap: https://www.hikarivet.com/sitemap.xml
